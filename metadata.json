@@ -1,0 +1,7 @@
+{
+  "name": "MindMap AI Studio Pro",
+  "description": "Professional AI-powered mind mapping architecture with dedicated creative suites.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
